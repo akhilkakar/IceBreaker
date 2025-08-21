@@ -12,8 +12,8 @@ isort = "*"
 langchain-openai = "*"
 langchain-community = "*"
 langchain-ollama = "*"
-langchain = "*"
 langchain-tavily = "*"
+langchain = "*"
 
 [dev-packages]
 
